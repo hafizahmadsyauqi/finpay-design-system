@@ -1,0 +1,110 @@
+{
+  "$description": "Finpay brand color tokens. Source: Finpay Brand Identity Guidelines v.001 (2019). Always use the exact values listed — do not auto-convert between color modes.",
+  "brand": {
+    "navy": {
+      "$description": "Pantone 281 C — primary brand color. Conveys Trust.",
+      "value": "#00205B",
+      "pantone": "281 C",
+      "cmyk": "100/85/5/36",
+      "rgb": "0/32/91"
+    },
+    "teal": {
+      "$description": "Pantone 320 C — Modern.",
+      "value": "#009CA6",
+      "pantone": "320 C",
+      "cmyk": "96/0/31/2",
+      "rgb": "0/156/166"
+    },
+    "yellow": {
+      "$description": "Pantone 1235 C — Hassle-free, simplicity.",
+      "value": "#FFB81C",
+      "pantone": "1235 C",
+      "cmyk": "0/31/98/0",
+      "rgb": "255/184/28"
+    },
+    "red": {
+      "$description": "Pantone 185 C — Bold, moving forward.",
+      "value": "#E4002B",
+      "pantone": "185 C",
+      "cmyk": "0/93/79/0",
+      "rgb": "228/0/43"
+    }
+  },
+  "navy": {
+    "50":  "#E6EAF1",
+    "100": "#C0CBDD",
+    "200": "#8B9CBE",
+    "300": "#566D9F",
+    "400": "#2B447D",
+    "500": "#00205B",
+    "600": "#001C50",
+    "700": "#001640",
+    "800": "#001030",
+    "900": "#000A20"
+  },
+  "teal": {
+    "50":  "#E0F5F6",
+    "100": "#B3E5E8",
+    "200": "#66CBD2",
+    "300": "#19B1BB",
+    "400": "#009CA6",
+    "500": "#009CA6",
+    "600": "#007D85",
+    "700": "#005E64",
+    "800": "#003F43",
+    "900": "#002022"
+  },
+  "yellow": {
+    "50":  "#FFF6E0",
+    "100": "#FFE9B3",
+    "200": "#FFD466",
+    "300": "#FFC740",
+    "400": "#FFB81C",
+    "500": "#FFB81C",
+    "600": "#D99A12",
+    "700": "#A6750D",
+    "800": "#735008",
+    "900": "#402C04"
+  },
+  "red": {
+    "50":  "#FCE0E5",
+    "100": "#F7B3BF",
+    "200": "#EF6679",
+    "300": "#EA334D",
+    "400": "#E4002B",
+    "500": "#E4002B",
+    "600": "#BD0024",
+    "700": "#8F001B",
+    "800": "#610012",
+    "900": "#330009"
+  },
+  "neutral": {
+    "$description": "Neutral / UI grays derived from brand assets.",
+    "white": "#FFFFFF",
+    "50":  "#F8F9FA",
+    "100": "#F2F2F2",
+    "200": "#E4E7EC",
+    "300": "#CDD2DA",
+    "400": "#9AA3B2",
+    "500": "#6B7280",
+    "600": "#4B5563",
+    "700": "#2F3C64",
+    "800": "#1C2A56",
+    "900": "#151111",
+    "black": "#000000"
+  },
+  "semantic": {
+    "primary":        { "value": "{brand.navy}", "hex": "#00205B" },
+    "secondary":      { "value": "{brand.teal}", "hex": "#009CA6" },
+    "accent":         { "value": "{brand.yellow}", "hex": "#FFB81C" },
+    "danger":         { "value": "{brand.red}", "hex": "#E4002B" },
+    "success":        { "value": "{brand.teal}", "hex": "#009CA6" },
+    "warning":        { "value": "{brand.yellow}", "hex": "#FFB81C" },
+    "background":     { "hex": "#FFFFFF" },
+    "surface":        { "hex": "#F8F9FA" },
+    "text-primary":   { "hex": "#00205B" },
+    "text-secondary": { "hex": "#4B5563" },
+    "text-inverse":   { "hex": "#FFFFFF" },
+    "border":         { "hex": "#E4E7EC" }
+  }
+}

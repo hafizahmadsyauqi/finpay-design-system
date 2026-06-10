@@ -1,0 +1,25 @@
+{
+  "name": "finpay-design-system",
+  "version": "1.0.0",
+  "description": "Design system and tokens derived from the Finpay Brand Identity Guidelines (Your Fintech Solutions).",
+  "keywords": ["finpay", "design-system", "design-tokens", "fintech", "brand", "css", "scss"],
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "dist/tokens.js",
+  "module": "dist/tokens.js",
+  "style": "dist/tokens.css",
+  "files": [
+    "tokens",
+    "dist",
+    "docs",
+    "assets"
+  ],
+  "exports": {
+    ".": "./dist/tokens.js",
+    "./css": "./dist/tokens.css",
+    "./scss": "./dist/tokens.scss"
+  },
+  "scripts": {
+    "preview": "echo \"Open preview/index.html in your browser\""
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$description": "Finpay typography tokens. Brand typeface is Kiro. Use a sans-serif fallback stack where Kiro is unavailable.",
+  "fontFamily": {
+    "brand":    "\"Kiro\", \"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+    "heading":  "\"Kiro\", \"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+    "body":     "\"Kiro\", \"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif"
+  },
+  "fontWeight": {
+    "light":   300,
+    "regular": 400,
+    "bold":    700
+  },
+  "usage": {
+    "$description": "Roles defined in the brand guideline.",
+    "headline": { "family": "brand", "weight": "regular", "style": "normal", "note": "Kiro Regular, largest size" },
+    "body":     { "family": "brand", "weight": "light",   "style": "normal", "note": "Kiro Light, second largest" },
+    "cta":      { "family": "brand", "weight": "bold",    "style": "italic", "note": "Kiro Bold Italic, smallest" }
+  },
+  "fontSize": {
+    "xs":   "0.75rem",
+    "sm":   "0.875rem",
+    "base": "1rem",
+    "lg":   "1.125rem",
+    "xl":   "1.25rem",
+    "2xl":  "1.5rem",
+    "3xl":  "1.875rem",
+    "4xl":  "2.25rem",
+    "5xl":  "3rem",
+    "6xl":  "3.75rem"
+  },
+  "lineHeight": {
+    "tight":   1.1,
+    "snug":    1.25,
+    "normal":  1.5,
+    "relaxed": 1.625
+  },
+  "letterSpacing": {
+    "tight":  "-0.02em",
+    "normal": "0",
+    "wide":   "0.04em"
+  }
+}

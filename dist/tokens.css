@@ -1,0 +1,142 @@
+/*
+ * Finpay Design System — CSS Custom Properties
+ * Source: Finpay Brand Identity Guidelines v.001 (2019)
+ * Generated from /tokens. Do not edit by hand.
+ */
+
+:root {
+  /* ---- Brand colors ---- */
+  --finpay-navy: #00205B;   /* Pantone 281 C  — Trust */
+  --finpay-teal: #009CA6;   /* Pantone 320 C  — Modern */
+  --finpay-yellow: #FFB81C; /* Pantone 1235 C — Simplicity */
+  --finpay-red: #E4002B;    /* Pantone 185 C  — Bold */
+
+  /* ---- Navy scale ---- */
+  --color-navy-50: #E6EAF1;
+  --color-navy-100: #C0CBDD;
+  --color-navy-200: #8B9CBE;
+  --color-navy-300: #566D9F;
+  --color-navy-400: #2B447D;
+  --color-navy-500: #00205B;
+  --color-navy-600: #001C50;
+  --color-navy-700: #001640;
+  --color-navy-800: #001030;
+  --color-navy-900: #000A20;
+
+  /* ---- Teal scale ---- */
+  --color-teal-50: #E0F5F6;
+  --color-teal-100: #B3E5E8;
+  --color-teal-200: #66CBD2;
+  --color-teal-300: #19B1BB;
+  --color-teal-500: #009CA6;
+  --color-teal-600: #007D85;
+  --color-teal-700: #005E64;
+  --color-teal-800: #003F43;
+  --color-teal-900: #002022;
+
+  /* ---- Yellow scale ---- */
+  --color-yellow-50: #FFF6E0;
+  --color-yellow-100: #FFE9B3;
+  --color-yellow-200: #FFD466;
+  --color-yellow-300: #FFC740;
+  --color-yellow-500: #FFB81C;
+  --color-yellow-600: #D99A12;
+  --color-yellow-700: #A6750D;
+  --color-yellow-800: #735008;
+  --color-yellow-900: #402C04;
+
+  /* ---- Red scale ---- */
+  --color-red-50: #FCE0E5;
+  --color-red-100: #F7B3BF;
+  --color-red-200: #EF6679;
+  --color-red-300: #EA334D;
+  --color-red-500: #E4002B;
+  --color-red-600: #BD0024;
+  --color-red-700: #8F001B;
+  --color-red-800: #610012;
+  --color-red-900: #330009;
+
+  /* ---- Neutrals ---- */
+  --color-white: #FFFFFF;
+  --color-neutral-50: #F8F9FA;
+  --color-neutral-100: #F2F2F2;
+  --color-neutral-200: #E4E7EC;
+  --color-neutral-300: #CDD2DA;
+  --color-neutral-400: #9AA3B2;
+  --color-neutral-500: #6B7280;
+  --color-neutral-600: #4B5563;
+  --color-neutral-700: #2F3C64;
+  --color-neutral-800: #1C2A56;
+  --color-neutral-900: #151111;
+  --color-black: #000000;
+
+  /* ---- Semantic ---- */
+  --color-primary: var(--finpay-navy);
+  --color-secondary: var(--finpay-teal);
+  --color-accent: var(--finpay-yellow);
+  --color-danger: var(--finpay-red);
+  --color-success: var(--finpay-teal);
+  --color-warning: var(--finpay-yellow);
+  --color-background: #FFFFFF;
+  --color-surface: #F8F9FA;
+  --color-text-primary: #00205B;
+  --color-text-secondary: #4B5563;
+  --color-text-inverse: #FFFFFF;
+  --color-border: #E4E7EC;
+
+  /* ---- Typography ---- */
+  --font-brand: "Kiro", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-heading: var(--font-brand);
+  --font-body: var(--font-brand);
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+
+  /* ---- Spacing ---- */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ---- Radius ---- */
+  --radius-none: 0;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999px;
+  --radius-full: 9999px;
+
+  /* ---- Shadow ---- */
+  --shadow-sm: 0 1px 2px rgba(0, 32, 91, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 32, 91, 0.10);
+  --shadow-lg: 0 12px 32px rgba(0, 32, 91, 0.14);
+}
